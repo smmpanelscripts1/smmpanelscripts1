@@ -1,4 +1,4 @@
-# 🚀 PrimePanel Development Services
+# 🚀 PrimePanel Open Source Development Services
 ![Visitor Count](https://komarev.com/ghpvc/?username=smmpanelscripts1)
 
 
